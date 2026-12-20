@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a change or addition
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests backed by a concrete use case are the most helpful. Check ROADMAP.md and the open issues first.
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options:
+        - Discovery
+        - Reference architecture and templates
+        - Migration planner
+        - Verification suite
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation in your organization or environment, without confidential details.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Standards or guidance involved
+      description: For example a NIST publication, a PKCS#11 or KMIP feature, or a cloud provider API.

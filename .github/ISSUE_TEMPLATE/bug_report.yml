@@ -1,0 +1,54 @@
+name: Bug report
+description: Something does not work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not report security vulnerabilities here.** Use the Security tab ("Report a vulnerability") instead. See SECURITY.md.
+
+        Do not include real keys, credentials, account IDs, hostnames, production CBOMs or customer data. Use synthetic data.
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options:
+        - Discovery
+        - Reference architecture and templates
+        - Migration planner
+        - Verification suite
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Ideally using SoftHSMv2, mocks or a test account.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, cloud provider, HSM type (PKCS#11 or KMIP version) if relevant. Vendor names are fine; internal configuration details are not.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This report contains no secrets, real identifiers, customer data or confidential material.
+          required: true
