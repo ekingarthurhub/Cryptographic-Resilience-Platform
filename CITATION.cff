@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Cryptographic Resilience Platform"
+abstract: >-
+  An open-source toolkit to help U.S. financial institutions and critical
+  infrastructure operators move cloud systems to NIST post-quantum
+  cryptography (FIPS 203, 204 and 205), with keys anchored in hardware
+  security modules. Early development; see ROADMAP.md for module status.
+type: software
+authors:
+  - given-names: "Ernest King"
+    family-names: "Arthur"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+license: Apache-2.0
+repository-code: "https://github.com/ekingarthurhub/Cryptographic-Resilience-Platform"
+keywords:
+  - post-quantum cryptography
+  - hardware security module
+  - crypto-agility
+  - cryptographic bill of materials
+  - PKCS#11
+  - KMIP
+  - FIPS 203
+  - FIPS 204
+  - FIPS 205
+# Add after the first Zenodo release:
+# doi: "10.5281/zenodo.XXXXXXX"

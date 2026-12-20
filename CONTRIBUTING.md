@@ -1,0 +1,50 @@
+# Contributing
+
+Thank you for your interest. The project is at an early stage, and design feedback is as useful as code.
+
+## Ground rules
+
+1. **Say only what is true.** A feature is marked **planned** until it has tests and has shipped in a release. Do not describe unfinished work as working, in code comments, docs or pull requests.
+2. **No confidential material.** Do not contribute anything you are not free to share publicly. That includes vendor-internal documentation, material under non-disclosure agreements, unpublished manuscripts under review, and employer-confidential code.
+3. **No customer or production data.** No real keys, credentials, CBOMs, logs, hostnames or account identifiers, in code, tests, issues or screenshots. Use synthetic data.
+4. **Stay vendor-neutral.** Use PKCS#11 and KMIP for HSMs, and the cloud providers' public key-management APIs. Vendor-specific behavior may be handled in clearly separated adapters, based only on public documentation.
+5. **Plain language.** Write for a busy security engineer. Prefer short sentences and avoid marketing terms.
+
+## How to contribute
+
+- **Questions and ideas:** GitHub Discussions.
+- **Bugs and feature requests:** GitHub Issues. Check for existing ones first.
+- **Security problems:** do not use public issues. See [SECURITY.md](SECURITY.md).
+- **Code and docs:** fork, branch, and open a pull request. Link it to an issue where one exists.
+
+## Pull request checklist
+
+- [ ] Tests added or updated, and passing in CI
+- [ ] Tests use SoftHSMv2, mocks or test accounts only
+- [ ] Documentation updated, with status labels kept accurate
+- [ ] No secrets, real identifiers or confidential material
+- [ ] Each commit signed off (see below)
+
+## Developer Certificate of Origin
+
+The project uses the [Developer Certificate of Origin](https://developercertificate.org/) (DCO) rather than a contributor license agreement. Add a sign-off line to each commit:
+
+```
+git commit -s -m "Describe the change"
+```
+
+This adds `Signed-off-by: Your Name <you@example.com>`, which confirms you have the right to submit the work under the Apache License 2.0.
+
+## Standards the code follows
+
+- Algorithms: NIST FIPS 203, 204 and 205; transition dates from NIST IR 8547 and EO 14412, kept in configuration
+- CBOM format: CycloneDX, adjusted to CISA's minimum elements once published
+- HSM access: PKCS#11 and KMIP only
+
+## Releases and archiving
+
+Releases are tagged with semantic versions (`vMAJOR.MINOR.PATCH`). Each GitHub release is archived on Zenodo, which gives it a DOI. Citation metadata is kept in `CITATION.cff` and `.zenodo.json`. Update both when authors or the description change.
+
+## Code of conduct
+
+Be respectful and constructive. A formal code of conduct will be added before the first release.
