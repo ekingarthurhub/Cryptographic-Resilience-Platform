@@ -24,7 +24,7 @@ In the repository, its issues, pull requests and discussions, and anywhere someo
 
 ## Reporting
 
-Report a problem to the maintainer at **security@techintellusa.com**, or use GitHub's "Report content" option. Reports are kept confidential as far as possible. Please include links or screenshots if you can.
+Report a problem to the maintainer at **report@techintellusa.com**, or use GitHub's "Report content" option. Reports are kept confidential as far as possible. Please include links or screenshots if you can.
 
 Security vulnerabilities go through [SECURITY.md](SECURITY.md), not this process.
 
