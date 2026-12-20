@@ -47,4 +47,4 @@ Releases are tagged with semantic versions (`vMAJOR.MINOR.PATCH`). Each GitHub r
 
 ## Code of conduct
 
-Be respectful and constructive. A formal code of conduct will be added before the first release.
+Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). How decisions are made is described in [GOVERNANCE.md](GOVERNANCE.md).

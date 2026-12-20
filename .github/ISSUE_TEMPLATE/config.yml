@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/ekingarthurhub/Cryptographic-Resilience-Platform/security/advisories/new
+    about: Please report security problems privately, not in public issues.
+  - name: Questions and ideas
+    url: https://github.com/ekingarthurhub/Cryptographic-Resilience-Platform/discussions
+    about: Ask questions and discuss design in GitHub Discussions.
