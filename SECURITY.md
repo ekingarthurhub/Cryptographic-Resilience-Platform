@@ -12,7 +12,7 @@ No version has been released yet. Once releases begin, security fixes will go to
 
 Please **do not** open a public issue for a security problem.
 
-Report it privately through GitHub's **"Report a vulnerability"** button under this repository's Security tab. If you cannot use that, email **[security contact to be added]**.
+Report it privately through GitHub's **"Report a vulnerability"** button under this repository's Security tab. If you cannot use that, email **security@techintellusa.com**.
 
 Please include:
 

@@ -10,7 +10,7 @@ type: software
 authors:
   - given-names: "Ernest"
     family-names: "King Arthur"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0002-6231-1149"
 license: Apache-2.0
 repository-code: "https://github.com/ekingarthurhub/Cryptographic-Resilience-Platform"
 keywords:
