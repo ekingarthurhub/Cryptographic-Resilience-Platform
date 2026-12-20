@@ -8,8 +8,8 @@ abstract: >-
   security modules. Early development; see ROADMAP.md for module status.
 type: software
 authors:
-  - given-names: "Ernest King"
-    family-names: "Arthur"
+  - given-names: "Ernest"
+    family-names: "King Arthur"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 license: Apache-2.0
 repository-code: "https://github.com/ekingarthurhub/Cryptographic-Resilience-Platform"
