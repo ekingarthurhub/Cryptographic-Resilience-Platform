@@ -1,5 +1,7 @@
 # Cryptographic Resilience Platform
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468363.svg)](https://doi.org/10.5281/zenodo.25468363)
+
 An open-source toolkit to help U.S. financial institutions and critical infrastructure operators move cloud systems to NIST post-quantum cryptography, with keys anchored in hardware security modules (HSMs).
 
 > **Status: early development.** Work begins in January 2027. None of the four modules below is working yet; each is marked **planned** until it has a tested release. See [ROADMAP.md](ROADMAP.md).
@@ -59,7 +61,7 @@ Please do not report security problems in public issues. See [SECURITY.md](SECUR
 
 ## Citing this project
 
-Each release will be archived on Zenodo with a DOI. Citation details are in [CITATION.cff](CITATION.cff). A DOI badge will be added here after the first archived release.
+Each release is archived on Zenodo. To cite the project as a whole, use DOI [10.5281/zenodo.25468363](https://doi.org/10.5281/zenodo.25468363), which always points to the latest release. Each release also has its own DOI, listed on the Zenodo record. Citation details are in [CITATION.cff](CITATION.cff).
 
 ## License
 
