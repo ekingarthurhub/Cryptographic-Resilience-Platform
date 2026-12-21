@@ -35,6 +35,10 @@ git commit -s -m "Describe the change"
 
 This adds `Signed-off-by: Your Name <you@example.com>`, which confirms you have the right to submit the work under the Apache License 2.0.
 
+The sign-off must be a single line, with the email address inside `< >`.
+
+**Note on early commits.** The first four commits on `main` (up to and including 2568d1c) were made or approved by the maintainer, Ernest King Arthur, before the sign-off format was settled. Some have no sign-off line and others do not use the standard format. This note confirms that all four are covered by the DCO.
+
 ## Standards the code follows
 
 - Algorithms: NIST FIPS 203, 204 and 205; transition dates from NIST IR 8547 and EO 14412, kept in configuration
