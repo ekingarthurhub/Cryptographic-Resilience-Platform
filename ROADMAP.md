@@ -11,7 +11,7 @@ This is a plan, not a promise. Dates are targets and may move. A module stays ma
 
 ## Phase 1: Build (January – December 2027)
 
-Goal: a v1.0 release with all four modules working against AWS and Azure and at least two HSM setups. One of these will be SoftHSMv2, so anyone can reproduce the tests.
+Goal: a v1.0 release with all four modules working against AWS and Azure and at least two HSM setups. One of these will be open-source software test tokens, so anyone can reproduce the tests. They are SoftHSMv2 for classical keys, Kryoptic for ML-KEM and ML-DSA, and a mock token for SLH-DSA until a software token supports it (see [decision record 0001](docs/decisions/0001-implementation-language.md)).
 
 ### Q1 2027: Foundations and Discovery (v0.1)
 

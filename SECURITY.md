@@ -47,4 +47,4 @@ Out of scope:
 
 - Test only against systems and HSMs you own or are authorized to test.
 - Never send real key material, credentials, customer data or production CBOMs to the maintainers.
-- Use SoftHSMv2 or a test HSM partition where possible.
+- Use a software test token (SoftHSMv2 or Kryoptic) or a test HSM partition where possible.

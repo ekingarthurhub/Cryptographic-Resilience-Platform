@@ -20,7 +20,7 @@ Thank you for your interest. The project is at an early stage, and design feedba
 ## Pull request checklist
 
 - [ ] Tests added or updated, and passing in CI
-- [ ] Tests use SoftHSMv2, mocks or test accounts only
+- [ ] Tests use software test tokens (SoftHSMv2, Kryoptic), mocks or test accounts only
 - [ ] Documentation updated, with status labels kept accurate
 - [ ] No secrets, real identifiers or confidential material
 - [ ] Each commit signed off (see below)
@@ -43,6 +43,7 @@ The sign-off must be a single line, with the email address inside `< >`.
 
 - Algorithms: NIST FIPS 203, 204 and 205; transition dates from NIST IR 8547 and EO 14412, kept in configuration
 - CBOM format: CycloneDX, adjusted to CISA's minimum elements once published
+- Language: Go (see [decision record 0001](docs/decisions/0001-implementation-language.md))
 - HSM access: PKCS#11 and KMIP only
 
 ## Releases and archiving
