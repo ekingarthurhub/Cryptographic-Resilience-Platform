@@ -1,6 +1,6 @@
 # 0001. Implementation language
 
-- **Status:** Proposed
+- **Status:** Accepted (December 21, 2026)
 - **Decision owner:** Ernest King Arthur (maintainer)
 - **Issue:** #2
 - **Library information checked:** December 2026
@@ -30,7 +30,7 @@ The infrastructure-as-code templates (Terraform) are separate from this choice.
 
 Java was not compared in depth. Its post-quantum PKCS#11 support depends on the specific JDK build, and it brings a large runtime for a command-line tool.
 
-## Proposed decision
+## Decision
 
 **Use Go.**
 
@@ -47,18 +47,24 @@ Rust is a close second and leads on PKCS#11 maturity and memory safety. It falls
 
 ## Consequences for testing
 
-SoftHSMv2 2.7.0 updated its PKCS#11 headers to version 3.2, but its release notes mention no ML-KEM, ML-DSA or SLH-DSA support. The plan is:
+Discovery is tested against **software tokens**: programs that behave like an HSM over PKCS#11 but run on an ordinary computer, including CI machines. No single open-source software token covers every key type the project reports, so the tests use three:
 
-- **SoftHSMv2** for classical key types (RSA, ECDSA, AES), as the roadmap already says.
-- **Kryoptic**, an open-source PKCS#11 software token, for post-quantum key types. It offers the PKCS#11 3.2 interface by default and supports ML-KEM and ML-DSA.
+| Key types | Test token |
+|---|---|
+| Classical: RSA, ECDSA, AES | **SoftHSMv2** |
+| ML-KEM (FIPS 203), ML-DSA (FIPS 204) | **Kryoptic**, which offers the PKCS#11 3.2 interface by default |
+| SLH-DSA (FIPS 205) | **Mock token** (see below) |
 
-If this is accepted, issue #8 and ROADMAP.md will be updated to name both tokens.
+SoftHSMv2 2.7.0 updated its PKCS#11 headers to version 3.2, but its release notes mention no ML-KEM, ML-DSA or SLH-DSA support. That is why a second token is needed.
 
-## What happens when this is accepted
+**SLH-DSA.** No open-source software token with confirmed SLH-DSA support was found. Discovery only reads key metadata (key type and parameter set); it does not sign. So SLH-DSA handling is tested with a mock token that returns the attributes PKCS#11 3.2 defines for SLH-DSA keys. This fully tests the project's own code. It does not show how a real device behaves; that is checked against real HSMs during the Phase 2 pilots, and the documentation says so. SLH-DSA is also the conservative backup in the architecture, with ML-DSA as the main signature algorithm. Issue #26 tracks finding a software token that supports it.
 
-1. Change the status above to **Accepted**, with the date.
-2. Commit an empty Go project skeleton with folders for the four modules (the last item of issue #2).
-3. Update issue #8 and ROADMAP.md as described above.
+In short: classical keys are tested with SoftHSMv2, ML-KEM and ML-DSA with Kryoptic, and SLH-DSA with a standards-based mock token until an open-source software token supports it; behavior on real hardware is confirmed during pilots.
+
+## Follow-up work
+
+1. Commit an empty Go project skeleton with folders for the four modules (the last item of issue #2).
+2. Update issue #8 and ROADMAP.md to name the three test tokens.
 
 ## References
 
