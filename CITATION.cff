@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "Cryptographic Resilience Platform"
 abstract: >-
-  An open-source toolkit to help U.S. financial institutions and critical
+  An open-source platform to help U.S. financial institutions and critical
   infrastructure operators move cloud systems to NIST post-quantum
   cryptography (FIPS 203, 204 and 205), with keys anchored in hardware
   security modules. Early development; see ROADMAP.md for module status.

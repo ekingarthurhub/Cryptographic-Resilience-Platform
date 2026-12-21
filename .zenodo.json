@@ -1,7 +1,7 @@
 {
   "title": "Cryptographic Resilience Platform",
   "upload_type": "software",
-  "description": "<p>An open-source toolkit to help U.S. financial institutions and critical infrastructure operators move cloud systems to NIST post-quantum cryptography (FIPS 203, 204 and 205), with keys anchored in hardware security modules (HSMs). Vendor-neutral: PKCS#11 and KMIP for HSMs, and cloud providers' key-management APIs.</p><p>Early development. See ROADMAP.md in the repository for the status of each module.</p>",
+  "description": "<p>An open-source platform to help U.S. financial institutions and critical infrastructure operators move cloud systems to NIST post-quantum cryptography (FIPS 203, 204 and 205), with keys anchored in hardware security modules (HSMs). Vendor-neutral: PKCS#11 and KMIP for HSMs, and cloud providers' key-management APIs.</p><p>Early development. See ROADMAP.md in the repository for the status of each module.</p>",
   "creators": [
     {
       "name": "King Arthur, Ernest",
