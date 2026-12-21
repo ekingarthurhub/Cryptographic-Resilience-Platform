@@ -37,7 +37,7 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Ideally using SoftHSMv2, mocks or a test account.
+      description: Ideally using a software test token (SoftHSMv2 or Kryoptic), mocks or a test account.
     validations:
       required: true
   - type: textarea

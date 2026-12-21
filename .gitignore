@@ -1,0 +1,23 @@
+# Build output
+/crp
+/dist/
+*.exe
+*.test
+*.out
+
+# Local test tokens and their data
+/softhsm-tokens/
+/kryoptic-data/
+*.db
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store

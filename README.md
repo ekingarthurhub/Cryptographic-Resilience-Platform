@@ -52,6 +52,12 @@ The project does not give legal or compliance advice. Its output is meant to hel
 There is nothing to install yet. Until the first release:
 
 - Read the [roadmap](ROADMAP.md) and the [architecture](docs/architecture.md).
+- Developers can build the empty command-line tool from source with Go 1.25 or later. It only reports the status of each module:
+
+  ```
+  go run ./cmd/crp status
+  ```
+
 - Comment on the design in GitHub Issues or Discussions.
 - See [CONTRIBUTING.md](CONTRIBUTING.md) if you would like to help.
 
