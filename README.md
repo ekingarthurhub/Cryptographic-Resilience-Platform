@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468363.svg)](https://doi.org/10.5281/zenodo.25468363)
 
-An open-source toolkit to help U.S. financial institutions and critical infrastructure operators move cloud systems to NIST post-quantum cryptography, with keys anchored in hardware security modules (HSMs).
+An open-source platform to help U.S. financial institutions and critical infrastructure operators move cloud systems to NIST post-quantum cryptography, with keys anchored in hardware security modules (HSMs).
 
 > **Status: early development.** Work begins in January 2027. None of the four modules below is working yet; each is marked **planned** until it has a tested release. See [ROADMAP.md](ROADMAP.md).
 
